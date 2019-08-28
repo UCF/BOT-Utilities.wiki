@@ -6,7 +6,7 @@
 
 ## Installation requirements
 
-This plugin is developed and tested against WordPress 4.9.7+ and PHP 5.4.x+. {{Modify version numbers as needed!}}
+This plugin is developed and tested against WordPress 4.9.7+ and PHP 5.4.x+.
 
 While this plugin should work against any server running the [minimum requirements for WordPress installations](https://wordpress.org/about/requirements/), we cannot guarantee compatibility with, or provide support for, installations on non-LAMP stacks (e.g. Windows installations).
 
