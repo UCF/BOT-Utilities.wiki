@@ -1,11 +1,9 @@
-This plugin includes the [shortcodes](https://codex.wordpress.org/shortcode) noted below, which you can add to your post content to display {{what?}} dynamically.
+This plugin includes the [shortcodes](https://codex.wordpress.org/shortcode) noted below, which you can add to your post content to display people and charters dynamically.
 
 ## Navigation
 
 - [[people-list]](#people-list)
 - [[charter-list]](#charter-list)
-
-{{Modify this list as needed}}
 
 -----
 
@@ -70,7 +68,7 @@ Returns a list of charters.
     <tbody>
         <tr>
             <td>taxonomy</td>
-            <td>Filters the list by people group.</td>
+            <td>Taxonomy to use.</td>
             <td>people_group</td>
         </tr>
         <tr>
