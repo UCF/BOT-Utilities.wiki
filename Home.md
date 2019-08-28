@@ -5,12 +5,10 @@ Welcome to the BOT Utilities wiki! This documentation is intended for anyone add
 
 ## About this plugin
 
-The BOT Utilities is a WordPress plugin developed by UCF Web Communications, intended for {{Who/What? Brief, 1-2 lines}}.
+The BOT Utilities is a WordPress plugin developed by UCF Web Communications, intended for  on the UCF BOT website. It provides various features and utility functions that aren't suitable for inclusion within a theme.
 
 ### Project goals
-{{Outline or explain, in detail, the specific goals and purpose of this plugin, and why it exists.}}
-
-{{Clarify any expectations or requirements for sites using this plugin; e.g. "This plugin is designed to pull data exclusively from [source].  While this plugin may work successfully against other data sources, doing so may lead to unexpected behavior in future releases.  We do not support its usage with data sources other than [source]."}}
+BOT-Utilities provides extra logic for the UCF BOT site that is unique to BOT's requirements and is not appropriate for inclusion in a theme or any other feature plugin.
 
 ### Should I use this plugin on my site?
-{{Include a description of an intended audience, which ties back into the project's goals.}}
+**This plugin is not intended for use with any other site besides UCF BOT.** If your project needs similar features provided in this plugin, consider forking the project and customizing it to your needs.

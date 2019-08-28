@@ -13,14 +13,14 @@ While this plugin should work against any server running the [minimum requiremen
 ### Required plugins
 These plugins *must* be activated for BOT Utilities to function properly.
 
-{{Bulleted list of required plugins + links to readmes/documentation here}}
+- [Advanced Custom Fields PRO](https://www.advancedcustomfields.com/)
 
 ### Supported plugins
 The plugins listed below are extended upon in this plugin--this may include custom layouts for feeds, additional functionality, etc.  These plugins are not technically required on sites running this plugin, and shouldn't be activated on sites that don't require their features.  A plugin does not have to be listed here to be compatible with BOT Utilities.
 
 For more information on how these plugins are extended in BOT Utilities, please see our [[Plugin Extensions and Overrides docs|Plugin Extensions and Overrides]].
 
-{{Bulleted list of supported plugins + links to readmes/documentation here}}
+- [UCF-People-CPT](https://github.com/UCF/UCF-People-CPT)
 
 -----
 
@@ -51,8 +51,6 @@ Before getting started: make sure you've satisfied all the [installation require
       See the [WP-CLI docs](https://developer.wordpress.org/cli/commands/plugin/install/) for more information.
 
 2. Activate the plugin: from your site's admin, click "Plugins" in the admin menu, find BOT Utilities in the list of plugins, and click "Activate".
-
-3. Configure the plugin: Navigate to Settings > BOT Utilities{{Update this path as necessary!!}}, and update any default plugin settings as necessary for your site.  See the [[plugin settings docs|Settings]] for detailed information on available options.
 
 That's it! Now you're ready to start using this plugin.
 
